@@ -1,0 +1,22 @@
+# Runs the whole system with one command:  docker compose up --build
+# Frontend  -> http://localhost:3000
+# Backend   -> http://localhost:8080
+services:
+  backend:
+    build: ./backend
+    container_name: sriram-backend
+    ports:
+      - "8080:8080"
+    volumes:
+      - backend-data:/app/data   # persist the H2 database across restarts
+
+  frontend:
+    build: .
+    container_name: sriram-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  backend-data:

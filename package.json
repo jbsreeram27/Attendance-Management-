@@ -1,0 +1,17 @@
+{
+  "name": "sriram-college-attendance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student attendance management system for Sriram College. One enrollment per device.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
